@@ -1,6 +1,5 @@
 <div align="right">
 
-[![Astonishing Awards](https://img.shields.io/badge/Astonishing_Awards-Project_Of_The_Day-F59E0B?style=flat-square)](https://astonishingawards.com/nominee/nitish-portfolio/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-nitishkr.fun-8B5CF6?style=flat-square)](https://nitishkr.fun)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nk2552003-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nk2552003/)
 [![Dev.to](https://img.shields.io/badge/Dev.to-nk2552003-0A0A0A?style=flat-square&logo=dev.to)](https://dev.to/nk2552003)
@@ -37,7 +36,7 @@ Freelance Full Stack Developer based in **Dehradun, India** with a focus on buil
 
 
 **Current Work**
-- Developing [ULTIMATE-MEDIA-DOWNLOADER](https://ultimate-media-downloader.fun/) — Open-source CLI tool supporting 115+ platforms, with a documentation site and releases on [Codeberg](https://codeberg.org/nk2552003/umd)
+- Developing [ULTIMATE-MEDIA-DOWNLOADER](https://ultimate-media-downloader.fun/) — Open-source CLI tool supporting 115+ platforms, with a documentation site and releases on [Codeberg](https://codeberg.org/nk2552003/umd) · 🏆 Astonishing Awards Project Of The Day <!-- CHECK -->
 - Building [Select2AI Extension](https://github.com/NK2552003/Select2AI_Extension) — Browser extension for AI-powered text analysis
 - Curating [Student Offer Repository](https://github.com/NK2552003/Student-Offer-Repository) — Source-linked catalog of free software, student plans, credits and trials, with eligibility and billing notes
 
@@ -72,6 +71,7 @@ Freelance Full Stack Developer based in **Dehradun, India** with a focus on buil
 
 | Award | Recognition | Entry |
 | --- | --- | --- |
+| [Astonishing Awards](https://astonishingawards.com/nominee/ultimate-media-downloader/) | 🏆 **Project Of The Day** (October 13, 2026) <!-- CHECK --> | Ultimate Media Downloader — [ultimate-media-downloader.fun](https://ultimate-media-downloader.fun/) |
 | [Astonishing Awards](https://astonishingawards.com/nominee/nitish-portfolio/) | 🏆 **Project Of The Day** (October 7, 2026) | Nitish Portfolio — [nitishkr.fun](https://nitishkr.fun) |
 | [WD Awards](https://wdawards.com/web/an-interactive-dev-portfolio) | Nominee, Portfolio category (January 2026) | An Interactive Dev Portfolio — [nitishkr.fun](https://nitishkr.fun) |
 
